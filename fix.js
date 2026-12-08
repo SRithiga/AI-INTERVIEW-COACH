@@ -1,0 +1,1 @@
+const fs=require("fs");let p="frontend/src/api/client.js";let t=fs.readFileSync(p,"utf8");let old="const API_BASE = \"/api\";";let nw="const API_BASE = import.meta.env.VITE_API_URL ? import.meta.env.VITE_API_URL + \"/api\" : \"/api\";";t=t.replace(old,nw);fs.writeFileSync(p,t);console.log(fs.readFileSync(p,"utf8").split("\n")[0]);
