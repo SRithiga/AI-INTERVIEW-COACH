@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Interview Coach
 
 Full-stack AI Interview Coach web application built with **React.js (Vite)**, **Python FastAPI**, **Google Gemini API**, **LangChain + RAG**, **FAISS**, and **SQLite**.
@@ -35,3 +36,7 @@ npm.cmd run dev
 ```
 
 Open `http://localhost:5173` in Chrome or Edge for full Web Speech API voice support.
+=======
+# AI-INTERVIEW-COACH
+An AI-powered interview preparation platform that analyzes resumes and job descriptions using Gemini AI and RAG, generates personalized interview questions, conducts voice-based mock interviews, and evaluates candidate performance with detailed feedback.
+>>>>>>> f89be197a34ff2cf911b7226a064671171c384bc
